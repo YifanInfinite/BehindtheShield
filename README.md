@@ -6,8 +6,7 @@
 </p>
 
 <p align="center">
-  <a href="#key-takeaways">Key Takeaways</a> &nbsp;·&nbsp;
-  <a href="#code">Code</a>
+  <a href="#key-takeaways">Key Takeaways</a> &nbsp
 </p>
 
 **How well do active defenses protect speech, and how much effort is required to bypass these defenses?**
