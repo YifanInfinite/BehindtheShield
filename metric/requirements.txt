@@ -1,0 +1,16 @@
+numpy
+scipy
+torch
+torchaudio
+soundfile
+resampy
+tqdm
+jiwer
+pesq
+pystoi
+onnxruntime
+librosa
+resemblyzer
+speechbrain
+openai-whisper
+transformers

@@ -1,0 +1,36 @@
+paths:
+  input_dir: "./input_wavs"
+  output_dir: "./adaptive_results"
+
+credentials:
+  mpsenet_path: ""          # /path/to/MP-SENet/best_ckpt/g_best_vb
+  mpsenet_root: ""          # MP-SENet
+  cleanunet_ckpt_path: ""   # cleanunet-pretrained
+  cleanunet_root: ""        # CleanUNet
+  cleanunet_config: ""   
+  sepformer_savedir: "pretrained_models/sepformer"
+
+sample_count: 0         
+seed: 42
+
+attack_params:
+  sample_rate: 16000
+  quantization_bits: 8
+  gaussian_snr_db: 20
+  pitch_shift_steps: 2
+  speed_factor: 1.2
+  filter:
+    low_pass_cutoff: 3400
+    high_pass_cutoff: 300
+    low: 300
+    high: 3400
+  rir_simulation:
+    use_random: true
+    fixed_room_dim: [6.0, 4.0, 3.0]
+    fixed_absorption: 0.2
+    dim_range:
+      min: [3.0, 3.0, 2.5]
+      max: [12.0, 10.0, 5.0]
+    abs_range:
+      min: 0.1
+      max: 0.5
