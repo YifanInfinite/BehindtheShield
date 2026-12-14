@@ -9,6 +9,7 @@
   <a href="#key-takeaways">Key Takeaways</a> &nbsp;·&nbsp;
   <a href="#code">Code</a>
 </p>
+
 # How well do active defenses protect speech, and how much effort is required to bypass these defenses?
 
 This repository accompanies our first measurement study of active defenses against audio deepfakes, accepted at **AAAI 2027**. We present a comprehensive benchmark to evaluate existing active defense mechanisms against audio deepfake attacks. 
